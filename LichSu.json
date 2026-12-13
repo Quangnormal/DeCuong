@@ -1,377 +1,8 @@
 {
-  "Mon": "Lịch sử",
+  "Mon": "Lịch sử 12 — Ôn tập kiểm tra cuối HKI",
   "QA": [
     {
-      "id": "q_01",
-      "Q": "Đâu là một trong những nội dung của mục tiêu, hành động mang tính toàn cầu đến năm 2030 của Liên hợp quốc?",
-      "A": "Chống nạn thất nghiệp.",
-      "B": "Quyền tự do chính trị.",
-      "C": "Chống bạo lực gia đình.",
-      "D": "Chất lượng giáo dục.",
-      "True": "D"
-    },
-    {
-      "id": "q_02",
-      "Q": "Đâu không phải là mục tiêu của Liên hợp quốc được quy định trong Hiến chương Liên hợp quốc?",
-      "A": "Duy trì tăng trưởng kinh tế, hội nhập quốc tế của các nước thành viên và các tranh chấp về kinh tế giữa các nước thành viên.",
-      "B": "Thúc đẩy hợp tác quốc tế để giải quyết các vấn đề kinh tế, xã hội, văn hóa, nhân đạo.",
-      "C": "Thúc đẩy quan hệ hữu nghị giữa các dân tộc trên cơ sở tôn trọng quyền bình đẳng, quyền tự quyết dân tộc.",
-      "D": "Đóng vai trò là trung tâm điều hòa các nỗ lực quốc tế vì những mục tiêu chung.",
-      "True": "A"
-    },
-    {
-      "id": "q_03",
-      "Q": "Đâu không phải là nguyên tắc cơ bản của Liên hợp quốc?",
-      "A": "Bình đẳng về chủ quyền giữa các quốc gia.",
-      "B": "Tôn trọng toàn vẹn lãnh thổ và độc lập chính trị quốc gia.",
-      "C": "Ưu tiên sử dụng vũ lực về tranh chấp trong quan hệ quốc tế.",
-      "D": "Giải quyết các tranh chấp quốc tế bằng biện pháp hòa bình.",
-      "True": "C"
-    },
-    {
-      "id": "q_04",
-      "Q": "Nội dung nào là cơ sở để tổ chức Liên hợp quốc đề ra nguyên tắc “Giải quyết các tranh chấp quốc tế bằng biện pháp hòa bình” ?",
-      "A": "Hòa bình là nguyện vọng, xu thế của các dân tộc trên thế giới.",
-      "B": "Hòa bình là điều kiện quyết định để duy trì chế độ chính trị.",
-      "C": "Mục đích của Liên hợp quốc là cân bằng lợi ích của các nước.",
-      "D": "Tranh chấp, xung đột xảy ra ở hầu hết các khu vực trên thế giới.",
-      "True": "A"
-    },
-    {
-      "id": "q_05",
-      "Q": "Hội nghị I-an-ta (2/1945) được tiến hành trong giai đoạn nào của Chiến tranh thế giới thứ hai?",
-      "A": "Vừa mới kết thúc.",
-      "B": "Bùng nổ và lan rộng.",
-      "C": "Giai đoạn sắp kết thúc.",
-      "D": "Đang diễn ra ác liệt.",
-      "True": "C"
-    },
-    {
-      "id": "q_06",
-      "Q": "“Trật tự thế giới hai cực I-an-ta” sau Chiến tranh thế giới thứ hai bị chi phối bởi hai cường quốc nào?",
-      "A": "Mỹ và Đức.",
-      "B": "Mỹ và Anh.",
-      "C": "Mỹ và Trung Quốc.",
-      "D": "Mỹ và Liên Xô.",
-      "True": "D"
-    },
-    {
-      "id": "q_07_1",
-      "Q": "Quyết định nào sau đây không phải là của Hội nghị I-an-ta (2/1945)?",
-      "A": "Thành lập tổ chức quốc tế là Liên hợp quốc.",
-      "B": "Thống nhất tiêu diệt chủ nghĩa phát xít.",
-      "C": "Hình thành trật tự thế giới mới.",
-      "D": "Phân chia phạm vi ảnh hưởng.",
-      "True": "C"
-    },
-    {
-      "id": "q_08",
-      "Q": "Mục tiêu chung được các cường quốc thỏa thuận trong hội nghị I-an-ta (2/1945) là",
-      "A": "chấm dứt tình trạng nội chiến ở Trung Quốc, Áo và Phần Lan.",
-      "B": "thủ tiêu chủ nghĩa thực dân và chủ nghĩa phân biệt chủng tộc.",
-      "C": "xây dựng nước Đức trở thành quốc gia thống nhất và dân chủ.",
-      "D": "tiêu diệt tận gốc phát xít Đức và chủ nghĩa quân phiệt Nhật Bản.",
-      "True": "D"
-    },
-    {
-      "id": "q_09",
-      "Q": "Để tiêu diệt chủ nghĩa quân phiệt Nhật Bản và nhanh chóng kết thúc chiến tranh, hội nghị I-an-ta đã quyết định",
-      "A": "Anh, Pháp, Mỹ sẽ tham gia chiến tranh chống Nhật ở châu Âu.",
-      "B": "Anh và Liên Xô tiêu diệt lực lượng quân Nhật tại Trung Quốc.",
-      "C": "Liên Xô sẽ đánh Nhật ở Châu Á sau khi đánh bại phát xít Đức.",
-      "D": "Liên Xô không đưa quân đội tham gia chống Nhật tại Châu Á.",
-      "True": "C"
-    },
-    {
-      "id": "q_10_1",
-      "Q": "Một trong những khu vực được hội nghị I-an-ta (1945) quy định thuộc phạm vi ảnh hưởng của Liên Xô là",
-      "A": "Tây Âu.",
-      "B": "Đông Âu.",
-      "C": "Nhật Bản.",
-      "D": "Triều Tiên.",
-      "True": "B"
-    },
-    {
-      "id": "q_10_2",
-      "Q": "Một trong những khu vực được hội nghị I-an-ta (1945) quy định thuộc phạm vi ảnh hưởng của Mỹ là",
-      "A": "Tây Âu.",
-      "B": "Đông Âu.",
-      "C": "Mông Cổ.",
-      "D": "Trung Đông.",
-      "True": "A"
-    },
-    {
-      "id": "q_11",
-      "Q": "Đâu là ranh giới phân chia phạm vi chiếm đóng Triều Tiên của Mỹ và Liên Xô được Hội nghị I-an-ta (2/1945) quy định?",
-      "A": "Vĩ tuyến 38.",
-      "B": "Sông Áp Lục.",
-      "C": "Vĩ tuyền 17.",
-      "D": "Cảng Icheon.",
-      "True": "A"
-    },
-    {
-      "id": "q_12",
-      "Q": "Trật tự thế giới mới được hình thành sau chiến tranh thế giới thứ hai (1945) là",
-      "A": "đơn cực.",
-      "B": "I-an-ta.",
-      "C": "Vec-xai.",
-      "D": "đa cực.",
-      "True": "B"
-    },
-    {
-      "id": "q_13",
-      "Q": "Theo quyết định của Hội nghị Ianta (2 - 1945), quốc gia nào dưới đây cần trở thành một quốc gia thống nhất và dân chủ?",
-      "A": "Mông Cổ.",
-      "B": "Nhật Bản.",
-      "C": "Trung Quốc.",
-      "D": "Triều Tiên.",
-      "True": "C"
-    },
-    {
-      "id": "q_14",
-      "Q": "Xu thế chủ đạo trong quan hệ giữa các cường quốc sau Chiến tranh lạnh là",
-      "A": "đối thoại, thỏa hiệp, tránh xung đột trực tiếp.",
-      "B": "tôn trọng vai trò của Liên hợp quốc.",
-      "C": "hợp tác, không cạnh tranh, không mâu thuẫn.",
-      "D": "hòa bình, không xung đột, tiến hành hợp tác.",
-      "True": "A"
-    },
-    {
-      "id": "q_15",
-      "Q": "Một trong những biểu hiện của xu thế Toàn cầu hóa là",
-      "A": "sự gia tăng của thương mại thế giới.",
-      "B": "mâu thuẫn giữa hai siêu cường Xô, Mỹ.",
-      "C": "xu thế hòa hoãn Đông, Tây thế kỷ XX.",
-      "D": "thế giới đã chia thành hai cực, hai phe.",
-      "True": "A"
-    },
-    {
-      "id": "q_16",
-      "Q": "Nội dung nào sau đây phản ánh đúng quan hệ quốc tế trong những năm đầu thế kỉ XXI?",
-      "A": "Liên Xô và Mỹ suy giảm sức mạnh, ngày càng chịu sự cạnh tranh của các nước khác.",
-      "B": "Các nước có tiềm lực kinh tế, quân sự mạnh đóng vai trò chi phối quan hệ quốc tế.",
-      "C": "Trật tự hai cực I-an-ta từng bước được thiết lập, chi phối phần lớn quan hệ quốc tế.",
-      "D": "Trung Quốc là cường quốc số 1 thế giới, vươn lên lãnh đạo hệ thống xã hội chủ nghĩa.",
-      "True": "B"
-    },
-    {
-      "id": "q_17",
-      "Q": "Một trong những biểu tượng cho sự kết thúc Chiến tranh lạnh là",
-      "A": "Liên Xô chính thức sụp đổ (1991).",
-      "B": "bức tường Béc-lin sụp đố (11/1989).",
-      "C": "chiến tranh Việt Nam kết thúc (1975).",
-      "D": "vấn đề Nam Xu-đăng được giải quyết.",
-      "True": "B"
-    },
-    {
-      "id": "q_18",
-      "Q": "Tổ chức nào sau đây là tổ chức liên kết kinh tế thương mại lớn nhất thế giới?",
-      "A": "WTO",
-      "B": "APEC",
-      "C": "ASEM",
-      "D": "NAFTA.",
-      "True": "A"
-    },
-    {
-      "id": "q_19",
-      "Q": "Một trong những biểu tượng cho sự kết thúc của Chiến tranh lạnh là",
-      "A": "sự xuất hiện của xu thế toàn cầu hóa.",
-      "B": "Bức tường Béc-lin sụp đổ (1989).",
-      "C": "Mỹ sang thăm Liên Xô (1972).",
-      "D": "Mỹ sang thăm Trung Quốc (1972).",
-      "True": "B"
-    },
-    {
-      "id": "q_20",
-      "Q": "Nội dung nào dưới đây không phải là yếu tố dẫn đến sự ra đời của Hiệp hội các quốc gia Đông Nam Á (ASEAN)?",
-      "A": "Hạn chế ảnh hưởng từ bên ngoài vào khu vực.",
-      "B": "Tác động của xu thế toàn cầu hóa.",
-      "C": "Nhu cầu hợp tác giữa các nước để phát triển.",
-      "D": "Sự phát triển của xu thế liên kết khu vực.",
-      "True": "B"
-    },
-    {
-      "id": "q_21",
-      "Q": "Năm 2009, ASEAN thông qua lộ trình xây dựng Cộng đồng ASEAN với ba trụ cột chính gồm:",
-      "A": "Chính trị - An ninh; Kinh tế; Văn hóa - Xã hội.",
-      "B": "Chính trị - An ninh; Năng lượng; Văn hóa.",
-      "C": "Chính trị - An ninh; Kinh tế; Văn hóa – Giáo dục.",
-      "D": "Chính trị - Quân sự; Kinh tế ASEAN; Xã hội.",
-      "True": "A"
-    },
-    {
-      "id": "q_22",
-      "Q": "Đâu không phải là mục đích khi thành lập ASEAN?",
-      "A": "Tăng cường hợp tác kinh tế, văn hóa, xã hội.",
-      "B": "Phấn đấu để ASEAN trở thành tổ chức bao gồm tất cả các quốc gia châu Á.",
-      "C": "Tạo điều kiện cho các nước thành viên phát triển và hội nhập với khu vực, thế giới.",
-      "D": "Phấn đấu để Đông Nam Á trở thành khu vực hòa bình, tự do, thịnh vượng.",
-      "True": "B"
-    },
-    {
-      "id": "q_23",
-      "Q": "Nước nào sau đây ở Đông Nam Á không phải là nước tham gia kí tuyên bố về việc thành lập Hiệp hội các quốc gia Đông Nam Á vào năm 1967?",
-      "A": "In-đô-nê-xi-a.",
-      "B": "Ma-lai-xi-a.",
-      "C": "Bru-nây.",
-      "D": "Phi-líp-pin.",
-      "True": "C"
-    },
-    {
-      "id": "q_24",
-      "Q": "Yếu tố nào sau đây đã thúc đẩy các nước trong khu vực Đông Nam Á thành lập tổ chức ASEAN?",
-      "A": "Các quốc gia cần thấy cần phải đoàn kết với nhau để giành độc lập.",
-      "B": "Các cường quốc trên thế giới đang tìm cách can thiệp vào khu vực.",
-      "C": "Nền kinh tế của các nước Đông Nam Á đang khủng hoảng trầm trọng đòi hỏi phải hợp tác với nhau.",
-      "D": "Xu thế toàn cầu hóa đã thúc đẩy các quốc gia liên kết lại để giải quyết các vấn đề mang tính chất toàn cầu.",
-      "True": "B"
-    },
-    {
-      "id": "q_25",
-      "Q": "Ý nào dưới đây không đúng về bối cảnh lịch sử đưa đến xu hướng mở rộng thành viên của tổ chức ASEAN từ đầu những năm 90 của thế kỉ XX?",
-      "A": "Chiến tranh lạnh đã kết thúc.",
-      "B": "Vấn đề Cam-pu-chia đã được giải quyết.",
-      "C": "Chống lại sự hình thành trật tự đa cực.",
-      "D": "Tình hình chính trị khu vực được cải thiện.",
-      "True": "C"
-    },
-    {
-      "id": "q_26",
-      "Q": "Trong những sự kiện dưới đây sự kiện nào đánh dấu sự khởi sắc trong hoạt động của tổ chức ASEAN?",
-      "A": "Vấn đề Cam-pu-chia được giải quyết năm 1991.",
-      "B": "Hiệp ước Ba-li được kí kết năm 1976.",
-      "C": "Việt Nam gia nhập vào tổ chức năm 1995.",
-      "D": "Thông qua Hiến chương ASEAN (2007).",
-      "True": "B"
-    },
-    {
-      "id": "q_27",
-      "Q": "Mục tiêu tổng quát của ASEAN là",
-      "A": "Đoàn kết và hợp tác vì một ASEAN hòa bình, ổn định, cùng phát triển.",
-      "B": "Phát triển kinh tế, văn hóa, giáo dục và tiến bộ xã hội của các nước thành viên.",
-      "C": "Xây dựng Đông Nam Á thành một khu vực có tốc độ tăng trưởng kinh tế cao nhất thế giới.",
-      "D": "Giải quyết những khác biệt trong nội bộ liên quan đến mối quan hệ giữa ASEAN với các tổ chức quốc tế khác.",
-      "True": "A"
-    },
-    {
-      "id": "q_28",
-      "Q": "Theo Tuyên bố Ba-li (1976), cơ chế hoạt động cao nhất của ASEAN được xác định tại",
-      "A": "Hội nghị Thượng đỉnh.",
-      "B": "Hội nghị Ngoại trưởng.",
-      "C": "Hội nghị Bộ trưởng quốc phòng.",
-      "D": "Hội nghị ASEAN+3.",
-      "True": "A"
-    },
-    {
-      "id": "q_29",
-      "Q": "ASEAN đã thực hiện nội dung nào sau đây trong quá trình phát triển của mình để tạo nền tảng xây dựng một cộng đồng ASEAN?",
-      "A": "Cải thiện quan hệ với các nước trong khu vực.",
-      "B": "Kết nạp thêm các thành viên mới.",
-      "C": "Cải thiện quan hệ với các nước Đông Dương.",
-      "D": "Kết nạp thành viên ở ngoài khu vực.",
-      "True": "B"
-    },
-    {
-      "id": "q_30",
-      "Q": "Văn kiện nào sau đây xác định mục tiêu đưa ASEAN trở thành một nhóm hài hòa các dân tộc Đông Nam Á gắn bó trong một cộng đồng các xã hội đùm bọc lẩn nhau?",
-      "A": "Tầm nhìn ASEAN 2010.",
-      "B": "Tầm nhìn ASEAN 2015.",
-      "C": "Tầm nhìn ASEAN 2020.",
-      "D": "Tầm nhìn ASEAN 2025.",
-      "True": "C"
-    },
-    {
-      "id": "q_31",
-      "Q": "Hội nghị Cấp cao ASEAN lần thứ 37 năm 2020 được tổ chức tại",
-      "A": "Thái Lan.",
-      "B": "Cam-pu-chia.",
-      "C": "Ma-lai-xi-a.",
-      "D": "Hà Nội.",
-      "True": "D"
-    },
-    {
-      "id": "q_32",
-      "Q": "Ý nào dưới đây không phải là lĩnh vực của mục tiêu xây dựng Cộng đồng ASEAN?",
-      "A": "kinh tế.",
-      "B": "chính trị - an ninh.",
-      "C": "văn hóa - xã hội.",
-      "D": "nghệ thuật - văn hóa.",
-      "True": "D"
-    },
-    {
-      "id": "q_33",
-      "Q": "Bối cảnh khi xây dựng Cộng đồng ASEAN là",
-      "A": "Liên Xô – Trung Quốc đang cạnh tranh gay gắt.",
-      "B": "chiến tranh lạnh dần suy yếu.",
-      "C": "nhu cầu hợp tác và phát triển của ASEAN.",
-      "D": "quan hệ Xô – Mỹ diễn ra gay gắt.",
-      "True": "B"
-    },
-    {
-      "id": "q_34",
-      "Q": "Nội dung nào dưới đây không phải là mục tiêu của Cộng đồng ASEAN?",
-      "A": "Tạo dựng một khu vực hòa bình, ổn định, thịnh vượng và phát triển.",
-      "B": "Thúc đẩy hợp tác giữa các nước thành viên trong các lĩnh vực kinh tế, văn hóa, xã hội và an ninh.",
-      "C": "Nâng cao vị thế của ASEAN trên trường quốc tế.",
-      "D": "Tạo dựng sự cạnh tranh, phát triển kinh tế của các quốc gia.",
-      "True": "D"
-    },
-    {
-      "id": "q_35",
-      "Q": "Đâu không phải là trụ cột của Cộng đồng ASEAN?",
-      "A": "Cộng đồng Chia sẻ tương lai.",
-      "B": "Cộng đồng Chính trị - An ninh ASEAN.",
-      "C": "Cộng đồng Kinh tế ASEAN.",
-      "D": "Cộng đồng Văn hóa – Xã hội ASEAN.",
-      "True": "A"
-    },
-    {
-      "id": "q_36",
-      "Q": "Nội dung nào không phải là thách thức của Cộng đồng ASEAN?",
-      "A": "Chính trị ở một số nước còn phức tạp",
-      "B": "Chênh lệch về thu nhập, trình độ phát triển.",
-      "C": "Vị thế đối ngoại ngày càng cao.",
-      "D": "Diễn biến phức tạp trên Biển Đông.",
-      "True": "C"
-    },
-    {
-      "id": "q_37",
-      "Q": "Nội dung nào dưới đây không phải là nội dung chính của Cộng đồng Chính trị - An ninh ASEAN (APSC)?",
-      "A": "Hoạt động giữa các thành viên dựa trên các giá trị, chuẩn mực chung.",
-      "B": "Gắn kết, hòa bình và tự cường, có trách nhiệm chung bảo đảm an ninh toàn diện.",
-      "C": "Nâng hợp tác chính trị - an ninh lên một nấc thang mới.",
-      "D": "Xây dựng cộng đồng các xã hội đùm bọc lẫn nhau, gắn kết xã hội của khu vực.",
-      "True": "D"
-    },
-    {
-      "id": "q_38",
-      "Q": "Nội dung nào dưới đây không phải là nội dung chính của Cộng đồng Kinh tế ASEAN (AEC)?",
-      "A": "Tạo ra một thị trường chung và cơ sở sản xuất thống nhất.",
-      "B": "Xây dựng một khu vực có sức cạnh tranh, phát triển đồng đều.",
-      "C": "Xây dựng một khu vực năng động, quan hệ rộng mở với bên ngoài.",
-      "D": "Đưa kinh tế khu vực hội nhập vào nền kinh tế toàn cầu.",
-      "True": "C"
-    },
-    {
-      "id": "q_39",
-      "Q": "Nội dung nào dưới đây không phải là nội dung chính của Cộng đồng Văn hóa – Xã hội ASEAN (APSC)?",
-      "A": "Tạo dựng môi trường hòa bình và an ninh.",
-      "B": "Chú trọng phát triển con người.",
-      "C": "Xây dựng cộng đồng các xã hội đùm bọc lẫn nhau.",
-      "D": "Tạo ra một thị sản xuất trường chung.",
-      "True": "A"
-    },
-    {
-      "id": "q_40",
-      "Q": "Hội nghị toàn quốc của Đảng Cộng sản Đông Dương họp ở Tân Trào (14-15/8/1945) đã thông qua kế hoạch nào sau đây?",
-      "A": "Thống nhất các lực lượng vũ trang.",
-      "B": "Quyết định khởi nghĩa ở Hà Nội.",
-      "C": "Lãnh đạo toàn dân Tổng khởi nghĩa.",
-      "D": "Giải phóng dân tộc trong năm 1945.",
-      "True": "C"
-    },
-    {
-      "id": "q_41",
+      "type": "multiple_choice",
       "Q": "Nội dung nào sau đây là điều kiện khách quan thuận lợi cho Cách mạng tháng Tám nổ ra?",
       "A": "Chiến tranh thế giới thứ hai đã bùng nổ.",
       "B": "phát xít Đức đầu hàng quân Đồng minh.",
@@ -380,7 +11,7 @@
       "True": "D"
     },
     {
-      "id": "q_42",
+      "type": "multiple_choice",
       "Q": "Thời cơ khách quan thuận lợi của Cách mạng tháng Tám là sự kiện nào sau đây?",
       "A": "Nhật đảo chính lật đổ Pháp trên toàn Đông Dương (9/3/1945).",
       "B": "Mỹ ném hai quả bom nguyên tử xuống Nhật (6, 9/8/1945).",
@@ -389,7 +20,7 @@
       "True": "D"
     },
     {
-      "id": "q_43",
+      "type": "multiple_choice",
       "Q": "Theo những quy định tại hội nghị Pốt-đam, việc giải giáp quân Nhật ở Đông Dương được giao cho những quốc gia nào?",
       "A": "Anh – Trung Hoa Dân quốc.",
       "B": "Pháp – Anh.",
@@ -398,7 +29,7 @@
       "True": "A"
     },
     {
-      "id": "q_44",
+      "type": "multiple_choice",
       "Q": "Đại hội Quốc dân ở Tân Trào từ ngày 16 đến 17/8/1945 đã thông qua nội dung nào?",
       "A": "Phát lệnh Tổng khởi nghĩa trong cả nước.",
       "B": "Thành lập Chính phủ lâm thời nước Việt Nam Dân chủ Cộng hòa.",
@@ -407,120 +38,503 @@
       "True": "C"
     },
     {
-      "id": "q_45",
-      "Q": "Tổ chức cách mạng nào sau đây đã lãnh đạo nhân dân ta tiến hành cuộc Cách mạng tháng Tám giành được thắng lợi?",
-      "A": "Đảng Cộng sản Đông Dương.",
-      "B": "Đảng Cộng sản Việt Nam.",
-      "C": "Đảng Lao động Việt Nam.",
-      "D": "Việt Nam Quốc dân đảng.",
+      "type": "multiple_choice",
+      "Q": "Cách mạng tháng Tám năm 1945 ở Việt Nam nổ ra và giành thắng lợi nhanh chóng, ít đổ máu là do",
+      "A": "có điều kiện khách quan và chủ quan thuận lợi.",
+      "B": "toàn dân sẵn sàng tiến lênh Tổng khởi nghĩa.",
+      "C": "Đảng Lao động và Chủ tịch Hồ Chí Minh lãnh đạo.",
+      "D": "có sự đồng tình, ủng hộ của các nước trên thế giới.",
       "True": "A"
     },
     {
-      "id": "q_46",
-      "Q": "Hình thức đấu tranh nào sau đây không được tiến hành trong Tổng khởi nghĩa tháng Tám (1945)?",
-      "A": "Quân sự.",
-      "B": "Chính trị.",
-      "C": "Binh vận.",
-      "D": "Nghị trường.",
+      "type": "multiple_choice",
+      "Q": "Thời cơ của Tổng khởi nghĩa giành chính quyền ở Việt Nam năm 1945 kết thúc khi nào?",
+      "A": "Nhật đầu hàng Đồng minh vô điều kiện.",
+      "B": "Quân Đồng minh vào giải giáp phát xít Nhật.",
+      "C": "Nhật đảo chính Pháp độc chiếm Đông Dương.",
+      "D": "Chiến tranh thế giới thứ hai kết thúc ở châu Âu.",
+      "True": "B"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Đại hội Quốc dân họp ở Tân Trào (từ ngày 16 - 17/8/1945) đã thể hiện",
+      "A": "ý chí thống nhất đoàn kết và nguyện vọng của toàn dân.",
+      "B": "cuộc Tổng khởi nghĩa đã diễn ra và thắng lợi nhanh chóng.",
+      "C": "chủ trương Tổng khởi nghĩa giành chính quyền của Đảng.",
+      "D": "quyết tâm phối hợp với phe Đồng minh để chống phát xít.",
+      "True": "A"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Thời cơ của Tổng khởi nghĩa tháng Tám được xác định trong khoảng thời gian từ khi",
+      "A": "Nhật đảo chính Pháp đến sau khi quân Đồng minh vào Đông Dương.",
+      "B": "Mỹ tuyên chiến với Nhật đến trước khi quân Đồng minh vào Đông Dương.",
+      "C": "Nhật đảo chính Pháp đến trước khi quân Đồng minh vào Đông Dương.",
+      "D": "Nhật đầu hàng Đồng minh đến trước khi quân Đồng minh vào Đông Dương.",
       "True": "D"
     },
     {
-      "id": "q_47",
-      "Q": "Một trong những nguyên nhân khách quan dẫn tới thắng lợi của Cách mạng tháng Tám (1945) là",
-      "A": "những thắng lợi của khối Đồng minh.",
-      "B": "sự chuẩn bị của Đảng trong 15 năm.",
-      "C": "tinh thần đoàn kết của nhân dân.",
-      "D": "sự giúp đỡ của Liên Xô, Trung Quốc.",
+      "type": "multiple_choice",
+      "Q": "Cách mạng tháng Tám năm 1945 ở Việt Nam và Cách mạng tháng Mười năm 1917 ở Nga có điểm giống nhau nào sau đây?",
+      "A": "Giải phóng dân tộc bị áp bức.",
+      "B": "Góp phần chống chủ nghĩa phát xít.",
+      "C": "Xóa bỏ các giai cấp bóc lột.",
+      "D": "Thành lập nhà nước công nông binh",
       "True": "A"
     },
     {
-      "id": "q_t_01",
-      "Q": "Đọc đoạn tư liệu sau đây: “Duy trì hòa bình và an ninh quốc tế, và để biểu đạt được mục đích đó, thi hành những biện pháp tập thể có hiệu quả để phòng ngừa và loại trừ các mối đe dọa hòa bình, cấm mọi hành vi xâm lược và phá hoại hòa bình khác; điều chỉnh hoặc giải quyết các vụ tranh chấp hoặc những tình thế có tính chất quốc tế có thể đưa đến sự phá hoại hòa bình, bằng biện pháp hòa vình theo đúng nguyên tắc của công lí và pháp luật quốc tế”. (Trích: Điều 1, Hiến chương Liên hợp quốc, ngày 24-10-1945)",
+      "type": "multiple_choice",
+      "Q": "Hình thức và phương pháp của cách mạng tháng Tám năm 1945 ở Việt Nam là",
+      "A": "khởi nghĩa từ đô thị rồi lan ra các vùng nông thôn, đấu tranh chính trị là chủ yếu.",
+      "B": "là một cuộc cách mạng bạo lực có kết hợp đấu tranh chính trị và vũ trang.",
+      "C": "khởi nghĩa từ nông thôn tiến vào thành thị, đấu tranh vũ trang là chủ yếu.",
+      "D": "là một cuộc cách mạng hòa bình có kết hợp đấu tranh chính trị với đấu tranh vũ trang.",
+      "True": "B"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Cách mạng tháng Tám năm 1945 ở Việt Nam và Cách mạng tháng Mười năm 1917 ở Nga có điểm chung nào sau đây?",
+      "A": "Góp phần cổ vũ phong trào cách mạng thế giới.",
+      "B": "Đối tượng đấu tranh chủ yếu là giai cấp tư sản.",
+      "C": "Nhiệm vụ chủ yếu là chống chủ nghĩa thực dân.",
+      "D": "Làm cho chủ nghĩa tư bản không còn là hệ thống hoàn chỉnh.",
+      "True": "A"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Để mở đầu cho cuộc chiến tranh xâm lược Việt Nam lần thứ hai, Pháp đã tấn công",
+      "A": "trụ sở Ủy ban hành chính Nam Bộ.",
+      "B": "cơ quan Trung ương cục miền Nam.",
+      "C": "căn cứ Củ Chi và địa đạo Vĩnh Mốc.",
+      "D": "cửa biển Thuận An và kinh đô Huế.",
+      "True": "A"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Khi Pháp xâm lược Nam Bộ, Đảng và Chính phủ Việt Nam đã có hành động nào sau đây?",
+      "A": "Đã tiến hành đàm phán khẩn cấp với Pháp.",
+      "B": "Tố cáo hành vi của Pháp đến Liên hợp quốc.",
+      "C": "Đưa toàn bộ quân đội vào Nam chiến đấu.",
+      "D": "Huy động cả nước để chi viện cho Nam Bộ.",
+      "True": "D"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Một trong những nội dung của đường lối kháng chiến chống Pháp (1945 - 1954) là",
+      "A": "đoàn kết kháng chiến.",
+      "B": "vườn không nhà trống.",
+      "C": "toàn dân kháng chiến.",
+      "D": "đánh nhanh thắng nhanh.",
+      "True": "C"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Đâu là một trong những thắng lợi mà nhân dân Việt Nam đã giành được trong cuộc kháng chiến chống Pháp (1945 - 1954)?",
+      "A": "Chiến thắng An Lão.",
+      "B": "Chiến thắng Việt Bắc.",
+      "C": "Chiến thắng Cửa Việt.",
+      "D": "Chiến thắng Vạn Tường.",
+      "True": "B"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Việc Chính phủ Việt Nam kí Hiệp định Sơ bộ với Chính phủ Pháp đem lại ý nghĩa tích cực nào sau đây?",
+      "A": "Loại bớt được một kẻ thù nguy hiểm trong bối cảnh phức tạp.",
+      "B": "Chính phủ Pháp thừa nhận quyền dân tộc cơ bản của Việt Nam.",
+      "C": "Việt Nam có đầy đủ thời gian chuẩn bị mở chiến dịch Việt Bắc.",
+      "D": "Làm thất bại tham vọng của Pháp muốn đưa quân ra miền Bắc.",
+      "True": "A"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Theo Hiệp định Sơ bộ (6-3-1946), Chính phủ Pháp phải tôn trọng Việt Nam là một quốc gia",
+      "A": "liên hiệp.",
+      "B": "tự do.",
+      "C": "dân chủ.",
+      "D": "độc lập.",
+      "True": "B"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Thắng lợi nào của quân và dân Việt Nam đã đánh bại chiến thuật đánh nhanh thắng nhanh của Pháp, buộc chúng phải chuyển sang đánh lâu dài?",
+      "A": "Tầm Vu (1948).",
+      "B": "Biên Giới (1950).",
+      "C": "Việt Bắc (1947).",
+      "D": "Hòa Bình (1951)",
+      "True": "C"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Quân dân Việt Nam đã giành quyền chủ động trên chiến trường chính Bắc Bộ sau thắng lợi của chiến dịch nào sau đây?",
+      "A": "Tầm Vu (1948).",
+      "B": "Biên Giới (1950).",
+      "C": "Việt Bắc (1947).",
+      "D": "Hòa Bình (1951)",
+      "True": "B"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Pháp đề ra kế hoạch Nava (1953) với mục đích chính là",
+      "A": "kết thúc chiến tranh trong danh dự.",
+      "B": "đưa được tù binh Pháp trở về nước,",
+      "C": "tiêu diệt hoàn toàn bộ đội Việt Nam.",
+      "D": "thành lập Liên bang Đông Dương.",
+      "True": "A"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Nét độc đáo về nghệ thuật quân sự trong cuộc chiến đấu ở các đô thị Bắc vĩ tuyến 16 trong kháng chiến chống Pháp (1945 – 1954) là:",
+      "A": "Kiềm chế, giam chân địch trong các đô thị",
+      "B": "Chủ động tấn công và chủ động rút lui.",
+      "C": "Kết hợp giữa tiến công và nổi dậy.",
+      "D": "Bao vây, chia cắt, cô lập địch.",
+      "True": "B"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Một trong những cơ sở để Đảng Cộng sản Đông Dương đề ra đường lối kháng chiến toàn dân là do",
+      "A": "Pháp đã suy yếu, tổn thất.",
+      "B": "truyền thống của dân tộc.",
+      "C": "Mỹ đã hỗ trợ cho Pháp.",
+      "D": "tình hình thế giới yêu cầu.",
+      "True": "B"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Bài học kinh nghiệm rút ra từ thắng lợi của cuộc kháng chiến chống Pháp (1945 – 1954) được vận dụng trong xây dựng đất nước hiện nay là",
+      "A": "kết hợp đấu tranh quân sự kết hợp với đấu tranh ngoại giao.",
+      "B": "đoàn kết toàn dân, phát huy sức mạnh của nhân dân.",
+      "C": "tận dụng thời cơ, chớp thời cơ cách mạng kịp thời.",
+      "D": "kiên quyết, khéo léo trong đấu tranh quân sự.",
+      "True": "B"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Chiến dịch chủ động tiến công lớn đầu tiên của bộ đội chủ lực Việt Nam trong cuộc kháng chiến chống thực dân Pháp (1945-1954) là",
+      "A": "Việt Bắc thu – đông năm 1947.",
+      "B": "Biên giới thu – đông năm 1950.",
+      "C": "Tây Bắc thu – đông năm 1952.",
+      "D": "Hòa Bình đông - xuân 1951-1952.",
+      "True": "B"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Từ 1954 đến 1956, miền Bắc thực hiện cải cách ruộng đất với mục tiêu nào sau đây?",
+      "A": "Người cày có ruộng.",
+      "B": "Đánh đuổi để quốc.",
+      "C": "Công bằng và dân chủ.",
+      "D": "Thống nhất đất nước.",
+      "True": "A"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Trong giai đoạn từ 1954 đến 1959, mục tiêu đấu tranh chủ yếu của nhân dân miền Nam là",
+      "A": "đòi Mỹ - Diệm thi hành Hiệp định Giơ-ne-vơ.",
+      "B": "xây dựng và phát triển các lực lượng vũ trang",
+      "C": "chuẩn bị tổ chức các cuộc phản công quân sự.",
+      "D": "xây dựng các căn cứ địa ở nông thôn.",
+      "True": "A"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Nghị quyết 15 của Đảng Lao động Việt Nam (1959) đã quyết định",
+      "A": "tiến hành chiến tranh du kích, xây dựng các căn cứ địa.",
+      "B": "phát lệnh tổng khởi nghĩa tiến công trên toàn miền Nam.",
+      "C": "để nhân dân nhân miền Nam sử dụng bạo lực khởi nghĩa.",
+      "D": "phái lực lượng ra miền Bắc chở vũ khí vào Nam đánh Mỹ.",
+      "True": "C"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Nội dung nào sau đây <b>không</b> phải là ý nghĩa của phong trào “Đồng khởi” (1959 - 1960) ở miền Nam Việt Nam?",
+      "A": "Lung lay chính quyền Ngô Đình Diệm.",
+      "B": "Đánh bại chiến tranh cục bộ”của đế quốc Mỹ.",
+      "C": "Bước phát triển của cách mạng miền Nam.",
+      "D": "Cách mạng miền Nam sang thế phản công.",
+      "True": "B"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Đại hội đại biểu toàn quốc lần thứ III của Đảng Lao động Việt Nam (9/1960) đã xác định nhiệm vụ của cách mạng miền Bắc là",
+      "A": "tiến lên chủ nghĩa xã hội.",
+      "B": "cải tạo xã hội chủ nghĩa.",
+      "C": "trực tiếp chống Mỹ - Diệm.",
+      "D": "chống chiến tranh phá hoại.",
+      "True": "A"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Đại hội đại biểu toàn quốc lần thứ III của Đảng Lao động Việt Nam (9/1960) đã xác định nhiệm vụ của cách mạng miền Nam là",
+      "A": "vừa kháng chiến vừa kiến quốc, xây dựng căn cứ địa.",
+      "B": "đấu tranh đòi Mỹ - Diệm thi hành Hiệp định Giơ-ne-vơ.",
+      "C": "hoàn thành cuộc cách mạng dân tộc dân chủ nhân dân.",
+      "D": "khôi phục kinh tế, hàn gắn vết thương của chiến tranh.",
+      "True": "C"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Đại hội đại biểu toàn quốc lần thứ III của Đảng Lao động Việt Nam (9/1960) xác định cách mạng xã hội chủ nghĩa ở miền Bắc có vai trò",
+      "A": "quyết định nhất đối với sự phát triển của cách mạng cả nước.",
+      "B": "quyết định trực tiếp đối với sự nghiệp giải phóng miền Nam.",
+      "C": "quyết định thành công của cách mạng xã hội chủ nghĩa trên cả nước.",
+      "D": "quyết định với sự nghiệp giải phóng miền Nam, thống nhất đất nước.",
+      "True": "A"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Âm mưu cơ bản của Mỹ trong chiến lược “chiến tranh đặc biệt” là",
+      "A": "dùng người Việt đánh người Việt.",
+      "B": "dùng chiến tranh nuôi chiến tranh.",
+      "C": "giành lại quyền chủ động đã bị mất.",
+      "D": "ngăn chặn sự chi viện của miền Bắc.",
+      "True": "A"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Một trong những thắng lợi của quân dân miền Nam trong cuộc chiến đấu chống chiến lược “chiến tranh cục bộ” của Mỹ (1965 - 1968) là",
+      "A": "Đồng Xoài.",
+      "B": "Vạn Tường.",
+      "C": "Trung Lào.",
+      "D": "Bình Giã.",
+      "True": "B"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Chiến thuật nào sau đây được Mỹ sử dụng trong chiến lược “chiến tranh cục bộ” ở miền Nam Việt Nam (1965 - 1968)?",
+      "A": "Tìm diệt và bình định.",
+      "B": "Đánh chăc tiền chắc.",
+      "C": "Chiến tranh tổng lực.",
+      "D": "Bình định lần chiếm.",
+      "True": "A"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Trong cuộc chiến đấu chống chiến tranh đặc biệt (1961-1965) của quân dân miền Nam, ba mũi giáp công là",
+      "A": "quân sự, chính trị, ngoại giao.",
+      "B": "quân sự, chính trị và binh vận.",
+      "C": "quân sự, văn hóa và giáo dục.",
+      "D": "tư tưởng, văn hóa và kinh tế.",
+      "True": "B"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Sau thất bại của chiến lược chiến tranh cục bộ (1965 - 1968), Mỹ đã làm gì để tiếp tục thực hiện âm mưu biến miền Nam thành căn cứ quân sự, thuộc địa kiểu mới?",
+      "A": "Gây cuộc chiến tranh phá hoại miền Bắc lần ba.",
+      "B": "Tuyên bố “Mỹ hóa trở lại” chiến tranh xâm lược.",
+      "C": "Thực hiện chiến lược Việt Nam hóa chiến tranh.",
+      "D": "Thực hiện chiến lược chiến tranh đặc biệt mới.",
+      "True": "C"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Sự kiện nào sau đây ghi nhận nhân dân Việt Nam đã “căn bản” hoàn thành nhiệm vụ đánh cho “Mỹ cút”?",
+      "A": "Chiến thắng “Điện Biên Phủ trên không” (12-1972).",
+      "B": "Cuộc Tổng tiến công và nổi dậy Xuân 1975.",
+      "C": "Mỹ ngồi vào bàn đàm phán ở Hội nghị Pa-ri (1968).",
+      "D": "Mỹ chấp nhận kí kết Hiệp định Pa-ri (1-1973).",
+      "True": "D"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Thắng lợi nào sau đây chứng tỏ khả năng đánh bại chiến tranh cục bộ (1965- 1968) của quân và dân miền Nam?",
+      "A": "Đồng Xoài.",
+      "B": "Vạn Tường.",
+      "C": "Trung Lào.",
+      "D": "Bình Giã.",
+      "True": "B"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Một trong những nội dung thuận lợi của cách mạng Việt Nam từ sau tháng 4-1975 là",
+      "A": "được sự lãnh đạo của Đảng.",
+      "B": "Mỹ dỡ bỏ những cấm kinh tế.",
+      "C": "Khơ-me đỏ nên nắm quyền.",
+      "D": "Trung Quốc cải cách, mở cửa.",
+      "True": "A"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Một trong những nội dung khó khăn của cách mạng Việt Nam từ sau tháng 4/1975 là",
+      "A": "có được sự lãnh đạo của Đảng.",
+      "B": "hậu quả chiến tranh nặng nề.",
+      "C": "Khơ-me đỏ nên nắm quyền.",
+      "D": "Trung Quốc cải cách, mở cửa.",
+      "True": "B"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Sau khi lên nắm quyền (4/1975) chính quyền Pôn-Pốt đã có hành động nào sau đây?",
+      "A": "Đi thăm Mỹ để mở rộng quan hệ đối ngoại cho Cam-pu-chia.",
+      "B": "Ủng hộ hết lòng cho công cuộc xây dựng đất nước Việt Nam.",
+      "C": "Phát động chiến tranh xâm lược biên giới Tây Nam Việt Nam.",
+      "D": "Liên kết với các nước Đông Nam Á để chống lại Trung Quốc.",
+      "True": "C"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Một trong những hành động khiêu khích, xâm phạm lãnh thổ của chính quyền Pôn-pốt đối với Việt Nam sau ngày 30/4/1975 là",
+      "A": "tổ chức cho người Khơ-me ở Việt Nam biểu tình.",
+      "B": "phái biệt kích để xâm nhập vào Hà Nội phá hoại.",
+      "C": "cho máy bay thả bom để phong tỏa cửa sông lớn.",
+      "D": "xâm nhập vào vùng biên giới trên đất liền Việt Nam.",
+      "True": "D"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Nội dung nào sau đây phản ánh đúng tình hình quan hệ Việt - Trung từ giữa năm 1975?",
+      "A": "Vẫn duy trì rất tốt đẹp.",
+      "B": "Dần trở nên căng thẳng.",
+      "C": "Chuyển sang đối đầu.",
+      "D": "Trung Quốc xâm lược.",
+      "True": "B"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Một trong những hành động thực thi chủ quyền của Chính phủ Việt Nam đối với quần đảo Trường Sa và Hoàng Sa là",
+      "A": "đưa lực lượng ra thực thi chủ quyền.",
+      "B": "xây dựng các sân bay quốc tế lớn.",
+      "C": "đã xây dựng nhiều căn cứ quân sự.",
+      "D": "cho Mỹ thuê lại các bên cảng ở đảo.",
+      "True": "A"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Tháng 3 năm 1988, Trung Quốc đã sử dụng lực lượng lớn tấn công vào đảo",
+      "A": "Phú Lâm.",
+      "B": "Gạc Ma.",
+      "C": "Đá Bắc.",
+      "D": "Hữu Nhật.",
+      "True": "B"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Ngay khi Trung Quốc tấn công vào các đảo thuộc quần đảo Trường Sa, Chính phủ Việt Nam đã có một trong những hành động nào sau đây?",
+      "A": "Tổ chức hạm đội để chiếm lại.",
+      "B": "Thông báo cho Liên Hợp quốc.",
+      "C": "Ra lệnh Tổng động viên cả nước.",
+      "D": "Xin viện trợ khẩn cấp từ Liên Xô.",
+      "True": "B"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Cơ sở pháp lý để Việt Nam bảo vệ chủ quyền biển đảo và phát triển kinh tế biển là",
+      "A": "Luật biển Việt Nam.",
+      "B": "Tuyên bố Băng-Cốc.",
+      "C": "Hiến chương ASEAN.",
+      "D": "Tầm nhìn ASEAN 2025.",
+      "True": "A"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Bản chất hai cuộc chiến tranh biên giới Tây Nam và biên giới phía Bắc của nhân dân Việt Nam là",
+      "A": "cuộc chiến tranh bảo vệ Tổ quốc.",
+      "B": "xung đột, tranh chấp biên giới.",
+      "C": "để xác lập địa vị số một châu Á.",
+      "D": "chiến tranh thống nhất đất nước.",
+      "True": "A"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Nguyên tắc giải quyết các tranh chấp trên Biển Đông của Chính phủ Việt Nam là",
+      "A": "giải quyết bằng biện pháp hòa bình.",
+      "B": "sẵn sàng sử dụng vũ lực để tự vệ.",
+      "C": "liên minh quân sự với Mỹ, Anh.",
+      "D": "xây dựng đặc khu tại Trường Sa.",
+      "True": "A"
+    },
+    {
+      "type": "multiple_choice",
+      "Q": "Tổ chức nào sau đây có vai trò đoàn kết toàn dân tộc Việt Nam trong việc bảo vệ chủ quyền đất nước?",
+      "A": "Ban Chấp hành Trung ương.",
+      "B": "Mặt trận Tổ quốc Việt Nam.",
+      "C": "Ban Tuyên giáo Trung ương.",
+      "D": "Ban Dân vận Trung ương.",
+      "True": "B"
+    },
+    {
       "type": "true_false_set",
+      "Q": "Đọc đoạn tư liệu sau đây:<br>“Vì những lẽ trên, chúng tôi, chính phủ lâm thời của nước Việt Nam Dân chủ Cộng hòa, trịnh trọng tuyên bố với thế giới rằng:<br>Nước Việt Nam có quyền hưởng tự do và độc lập, và sự thật đã thành một nước tự do độc lập. Toàn thể dân tộc Việt Nam quyết đem tất cả tinh thần và lực lượng, tính mạng và của cải để giữ vững quyền tự do, độc lập ấy!”<br>(Trích Tuyên ngôn độc lập – Chủ tịch Hồ Chí Minh đọc ngày 2/9/1945 tại quảng trường Ba Đình, Hà Nội)",
       "questions": [
         {
-          "text": "Đoạn tư liệu thể hiện mục tiêu của Liên hợp quốc là thúc đẩy duy trì hòa bình và hợ tác quốc phòng nhằm đảm bảo nền hòa bình thế giới.",
-          "correct": false
-        },
-        {
-          "text": "Để thúc đẩy giải quyết các tranh chấp giữa các quốc gia thành viên, Liên Hợp quốc khuyến khích thông qua các văn bản pháp lý của mỗi nước làm cơ sở để giải quyết.",
-          "correct": false
-        },
-        {
-          "text": "Trong số các mục tiêu của Liên hợp quốc, duy trì hòa bình và an ninh quốc tế là mục tiêu được đặt lên hàng đầu.",
+          "text": "Nước Việt Nam Dân chủ Cộng hòa được tuyên bố ra đời vào ngày 2 tháng 9 năm 1945 sau này cũng là ngày Quốc khánh của nước Cộng hòa Xã hội Chủ nghĩa Việt Nam.",
           "correct": true
         },
         {
-          "text": "Ngày nay, Liên hơp quốc vẫn tiếp tục thúc đẩy mục tiêu giải quyết các vụ tranh chấp, xung đột quốc tế bằng biện pháp hòa bình.",
+          "text": "Bản Tuyên ngôn độc lập của Chủ tịch Hồ Chí Minh đã tuyên bố sự ra đời của nước xã hội chủ nghĩa đầu tiên trên thế giới.",
+          "correct": false
+        },
+        {
+          "text": "Lần đầu tiên trong lịch sử cách mạng của các dân tộc thuộc địa và nửa thuộc địa, một Đảng mới 15 tuổi đã lãnh đạo cách mạng thành công, đã nắm chính quyền toàn quốc.",
+          "correct": true
+        },
+        {
+          "text": "Sự ra đời của nước Việt Nam Dân chủ Cộng hòa đưa nhân dân Việt Nam từ thân phận nô lệ trở thành người làm chủ đất nước.",
           "correct": true
         }
       ]
     },
     {
-      "id": "q_t_02",
-      "Q": "Cho những thông tin trong bảng sau đây: 1949 NATO, 1949 Cách mạng TQ, 1955 Vác-sa-va, 1972 Ních-xơn thăm LX, 1972 Thỏa thuận LX-Mỹ, 1989 Mỹ-LX chấm dứt chiến tranh lạnh.",
       "type": "true_false_set",
+      "Q": "Đọc đoạn tư liệu sau đây:<br>“Hỡi đồng bào toàn quốc. Chúng ta muốn hòa bình. Chúng ta phải nhân nhượng. Nhưng chúng ta càng nhân nhượng thực dân Pháp càng lấn tới vì chúng quyết tâm cướp nước ta lần nữa! Không! Chúng ta thà hy sinh tất cả, chứ nhất định không chịu mất nước, nhất định không chịu làm nô lệ. Hỡi đồng bào! Chúng ta phải đứng lên! Bất kỳ đàn ông, đàn bà, không phân chia tôn giáo, đảng phái, dân tộc, bất kỳ người già, người trẻ. Hễ là người Việt Nam thì phải đứng lên đánh thực dân Pháp để cứu Tổ quốc. Ai có súng dùng súng, ai có gươm dùng gươm. Không có gươm thì dùng cuốc xuổng gậy gộc. Ai cũng phải ra sức chống thực dân Pháp cứu nước…”.<br>Đảng Cộng sản Việt Nam (2000), Văn kiện Đảng toàn tập, tập 8 (1945 - 1947), Nxb. Chính trị Quốc gia Sự thật, trang 160.",
       "questions": [
         {
-          "text": "Sự ra đời của NATO và Tổ chức Hiệp ước Vác-sa-va là một biểu hiện của Trật tự thế giới hai cực I-an-ta",
+          "text": "Đoạn tư liệu đề cập đến nguyên nhân bùng nổ cuộc kháng chiến chống thực dân Pháp.",
           "correct": true
         },
         {
-          "text": "Với thắng lợi của cách mạng Trung Quốc (1949) chứng tỏ ngay trong giai đoạn xác lập và phát triển, Trật tự thế giới hai cực I-an-ta đã có biểu hiện của sự rạn nứt.",
+          "text": "Đoạn tư liệu cho thấy việc kháng chiến chống Pháp phải đoàn kết ba nước Đông Dương.",
           "correct": false
         },
         {
-          "text": "Trật tự thế giới hai cực I-an-ta chính thức sụp đổ khi Mỹ và Liên Xô tuyên bố chấm dứt Chiến tranh lạnh.",
-          "correct": false
-        },
-        {
-          "text": "Trật tự thế giới hai cực I-an-ta suy yếu khi xu hướng hòa hoãn giữa Mỹ và Liên Xô bắt đầu xuất hiện từ đầu những năm 70 của thế kỉ XX.",
+          "text": "Đoạn tư liệu thể hiện quyết tâm kháng chiến chống Pháp của nhân dân ta.",
           "correct": true
+        },
+        {
+          "text": "Đoạn tư liệu nói lên nguyên nhân thắng lợi của cuộc kháng chiến chống thực dân Pháp.",
+          "correct": false
         }
       ]
     },
     {
-      "id": "q_t_03",
-      "Q": "Đọc đoạn tư liệu về sự hình thành các tổ chức khu vực ở Đông Nam Á đầu những năm 60 của thế kỷ XX.",
       "type": "true_false_set",
+      "Q": "Đọc đoạn tư liệu sau đây:<br>“Tập trung lực lượng mở những cuộc tấn công vào những hướng quan trọng về chiến lược mà địch tương đối yếu, nhằm tiêu diệt một bộ phận sinh lực địch, giải phóng đất đai, đồng thời buộc chúng phải bị động phân tán lực lượng đối phó với ta trên những địa bàn xung yếu mà chúng không thể bỏ...”<br>Võ Nguyên Giáp, Điện Biên Phủ, 1964, Nxb Quân đội Nhân dân, trang 47.",
       "questions": [
         {
-          "text": "Tiền thân của ASEAN là tổ chức Hiệp hội Đông Nam Á và MAPHILINDO.",
+          "text": "Đoạn tư liệu cho thấy mục tiêu của quân ta trong chiến dịch Điện Biên Phủ 1954.",
           "correct": false
         },
         {
-          "text": "Sau khi thành lập, tổ chức ASEAN gặp phải những bất đồng trong quan hệ.",
+          "text": "Đoạn tư liệu nêu rõ phương hướng chiến lược của ta trong Đông Xuân 1953-1954.",
           "correct": true
         },
         {
-          "text": "ASEAN ra đời năm 1967 với số thành viên chính thức ban đầu là năm nước.",
-          "correct": true
+          "text": "Đoạn tư liệu nói lên nghệ thuật quân sự “đánh điểm diệt viện” của quân ta.",
+          "correct": false
         },
         {
-          "text": "ASEAN ra đời khi Mỹ đang tiến hành cuộc chiến tranh xâm lược Việt Nam ở quy mô lớn.",
-          "correct": true
+          "text": "Đoạn tư liệu cho thấy quân ta chuẩn bị mở một loạt chiến dịch tiến công địch ở hầu khắp các chiến trường.",
+          "correct": false
         }
       ]
     },
     {
-      "id": "q_t_04",
-      "Q": "Đọc đoạn tư liệu về Hội nghị ASEAN-10 và quá trình phát triển của ASEAN.",
       "type": "true_false_set",
+      "Q": "Đọc đoạn tư liệu sau đây:<br>“Tháng 5 năm 1973, Bộ Chính trị Trung ương Đảng Lao động Việt Nam nhận định: Đế quốc Mỹ vẫn tiếp tục duy trì một sự cam kết nhất định về quân sự và tiếp tục giúp đỡ nguỵ quyền Sài Gòn để cho bọn tay sai đủ sức đứng vững và đối phó với miền Bắc, đồng thời đảm bảo cho Mỹ bám trụ lâu dài ở miền Nam, mà tránh được nguy cơ phải dính líu trực tiếp vào một cuộc chiến tranh mới ở miền Nam”.<br>(Đảng Cộng sản Việt Nam, Văn kiện Đảng Toàn tập, Tập 34, Nxb Chính trị Quốc gia, Hà Nội, 2004, tr.147)",
       "questions": [
         {
-          "text": "ASEAN là một tổ chức hợp tác gồm nhiều quốc gia có trình độ về kinh tế - xã hội khác nhau trong khu vực Đông Nam Á.",
+          "text": "Nội dung đoạn tư liệu phản ánh Mỹ vẫn tiếp tục thực hiện chiến lược Chiến tranh cục bộ ở miền Nam.",
+          "correct": false
+        },
+        {
+          "text": "Mỹ vẫn ngoan cố không từ bỏ âm mưu xâm lược thực dân kiểu mới ở miền Nam.",
           "correct": true
         },
         {
-          "text": "Trong giai đoạn hiện nay ASEAN vẫn đang tồn tại những khó khăn, bất ổn về tình hình kinh tế – chính trị - an ninh ở một số nước thành viên.",
-          "correct": true
+          "text": "Chính quyền Sài Gòn đủ sức giành thắng lợi vì có sự viện trợ liên tục từ phía Mỹ.",
+          "correct": false
         },
         {
-          "text": "Hội nghị ASEAN-10 có sự tham gia của các đối tác quan trọng thể hiện quá trình đa phương trong quan hệ đối ngoại của ASEAN.",
-          "correct": true
-        },
-        {
-          "text": "Tiến trình xây dựng khu vực thương mại tự do ASEAN - Trung Quốc (CAFTA) vào năm 2010 là quá trình ASEAN đang xây dựng trụ cột Chính trị - An ninh của cộng đồng ASEAN.",
+          "text": "Sự xuất hiện của quân đội Mỹ đẩy nhân dân miền Nam vào một cuộc chiến tranh mới.",
           "correct": false
         }
       ]
